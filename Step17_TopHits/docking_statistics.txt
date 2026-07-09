@@ -1,0 +1,9 @@
+==================================================
+Docking Statistics
+==================================================
+Total Docking Runs : 50
+Average Score      : -5.792
+Best Score         : -9.980
+Worst Score        : -3.395
+Median Score       : -5.699
+Std Dev            : 1.482

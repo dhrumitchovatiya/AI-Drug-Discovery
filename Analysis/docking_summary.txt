@@ -1,0 +1,23 @@
+==================================================
+Docking Summary
+==================================================
+
+Total Docking Runs : 50
+Average Affinity : -5.792
+
+Best Protein : pdb3eml
+Best Ligand : Atorvastatin
+Best Score : -9.980 kcal/mol
+
+Top 10 Hits
+--------------------------------------------------
+pdb3eml    Atorvastatin   -9.980
+pdb3eml    Losartan       -8.983
+pdb5ikr    Fluoxetine     -8.667
+pdb3eml    Amoxicillin    -8.586
+pdb3eml    Fluoxetine     -8.563
+pdb3eml    Omeprazole     -7.927
+pdb5ikr    Ibuprofen      -7.573
+pdb3eml    Ibuprofen      -7.525
+pdb1hvr    Atorvastatin   -7.285
+pdb1hvr    Fluoxetine     -6.560

@@ -1,0 +1,11 @@
+Ligand,Protein,Affinity (kcal/mol)
+Amoxicillin,pdb3eml,-8.586
+Aspirin,pdb5ikr,-6.331
+Atorvastatin,pdb3eml,-9.98
+Caffeine,pdb5ikr,-5.835
+Fluoxetine,pdb5ikr,-8.667
+Ibuprofen,pdb5ikr,-7.573
+Losartan,pdb3eml,-8.983
+Metformin,pdb3eml,-5.055
+Omeprazole,pdb3eml,-7.927
+Paracetamol,pdb5ikr,-5.997

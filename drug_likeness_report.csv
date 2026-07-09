@@ -1,0 +1,11 @@
+Drug,Lipinski,Drug-Likeness,Oral Absorption,Lipophilicity,Solubility,Flexibility,Permeability,Overall Assessment
+Aspirin,PASS,Excellent,High,Low,Moderate,Low,Good,Good drug-like properties with favorable physicochemical characteristics.
+Ibuprofen,PASS,Excellent,High,Moderate,Low,Low,Good,Good drug-like properties with favorable physicochemical characteristics.
+Paracetamol,PASS,Excellent,High,Low,Moderate,Low,Good,Good drug-like properties with favorable physicochemical characteristics.
+Metformin,PASS,Excellent,High,Very Low,High,Low,Moderate,Good drug-like properties with favorable physicochemical characteristics.
+Atorvastatin,FAIL,Poor,High,Very High,Low,High,Moderate,Multiple physicochemical limitations may reduce oral drug-likeness.
+Amoxicillin,PASS,Excellent,High,Low,High,Low,Moderate,Good drug-like properties with favorable physicochemical characteristics.
+Omeprazole,PASS,Excellent,High,Moderate,Moderate,Low,Good,Good drug-like properties with favorable physicochemical characteristics.
+Losartan,PASS,Excellent,High,High,Low,Moderate,Moderate,Good drug-like properties with favorable physicochemical characteristics.
+Fluoxetine,PASS,Excellent,High,High,Low,Moderate,Good,Good drug-like properties with favorable physicochemical characteristics.
+Caffeine,PASS,Excellent,High,Very Low,High,Low,Good,Good drug-like properties with favorable physicochemical characteristics.

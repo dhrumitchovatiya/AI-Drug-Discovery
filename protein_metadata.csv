@@ -1,0 +1,16 @@
+Protein File,Chains,Chain IDs,Protein Residues,Water Molecules,Ligands Present,Ligand Count
+pdb1cqe.ent,8,"A,B,C,D,E,F,G,H",1105,130,"BOG, FLP, HEM, NAG",4
+pdb1hvr.ent,2,"A,B",196,0,"CSO, XK2",2
+pdb1hwk.ent,4,"A,B,C,D",1587,225,"117, ADP",2
+pdb1m17.ent,1,A,312,20,AQ4,1
+pdb1o86.ent,1,A,575,570,"CL, GLY, LPR, ZN",4
+pdb1rx2.ent,1,A,159,153,"BME, FOL, MN, NAP",4
+pdb2ex6.ent,1,A,450,268,"AIX, GOL",2
+pdb3eml.ent,1,A,448,76,"SO4, STE, ZMA",3
+pdb3vo3.ent,1,A,303,368,"0KF, EDO",2
+pdb4cfe.ent,6,"A,B,C,D,E,F",1743,31,"992, AMP, SEP, STU, TPO",5
+pdb4ey7.ent,4,"A,B,C,D",1065,552,"E20, EDO, FUC, NAG, NO3",5
+pdb4yay.ent,1,A,393,0,ZD7,1
+pdb5ikr.ent,4,"A,B,C,D",1102,491,"BOG, COH, ID8, MAN, NAG, NH4",6
+pdb6dzy.ent,5,"A,H,L,V,B",988,0,"HJM, LMT, NAG",3
+pdb6lu7.ent,2,"A,C",309,84,"010, 02J, PJE",3

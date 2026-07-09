@@ -1,0 +1,16 @@
+Protein,Gene,PDB_ID,Disease,Category
+Cyclooxygenase-1,PTGS1,1CQE,Pain & Inflammation,Inflammation
+Cyclooxygenase-2,PTGS2,5IKR,Pain & Inflammation,Inflammation
+HMG-CoA Reductase,HMGCR,1HWK,High Cholesterol,Cardiovascular
+Angiotensin Converting Enzyme,ACE,1O86,Hypertension,Cardiovascular
+Angiotensin II Receptor,AGTR1,4YAY,Hypertension,Cardiovascular
+AMP-activated Protein Kinase,AMPK,4CFE,Diabetes,Metabolic
+EGFR,EGFR,1M17,Cancer,Cancer
+VEGFR2,KDR,3VO3,Cancer,Cancer
+Acetylcholinesterase,ACHE,4EY7,Alzheimer's Disease,Neurology
+Serotonin Transporter,SLC6A4,6DZY,Depression,Neurology
+Adenosine A2A Receptor,ADORA2A,3EML,CNS Stimulation,Neurology
+Penicillin Binding Protein,PBP,2EX6,Bacterial Infection,Antibacterial
+Dihydrofolate Reductase,DHFR,1RX2,Bacterial Infection,Antibacterial
+HIV Protease,PR,1HVR,HIV,Antiviral
+SARS-CoV-2 Main Protease,Mpro,6LU7,COVID-19,Antiviral
